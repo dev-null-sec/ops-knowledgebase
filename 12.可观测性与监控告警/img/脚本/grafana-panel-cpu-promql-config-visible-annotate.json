@@ -1,0 +1,30 @@
+{
+  "input": "grafana-panel-cpu-promql-config-visible.png",
+  "output": "grafana-panel-cpu-promql-config-visible-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [438, 456, 96, 33],
+      "label": "数据源",
+      "label_at": [438, 410]
+    },
+    {
+      "type": "box",
+      "rect": [480, 591, 426, 58],
+      "label": "CPU PromQL",
+      "label_at": [480, 545]
+    },
+    {
+      "type": "box",
+      "rect": [340, 325, 580, 78],
+      "label": "查询结果预览",
+      "label_at": [340, 280]
+    },
+    {
+      "type": "box",
+      "rect": [948, 228, 290, 34],
+      "label": "面板标题",
+      "label_at": [948, 182]
+    }
+  ]
+}

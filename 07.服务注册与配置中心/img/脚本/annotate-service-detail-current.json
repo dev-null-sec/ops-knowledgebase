@@ -1,0 +1,69 @@
+{
+  "input": "nacos-service-detail-ops-demo-current.png",
+  "output": "nacos-service-detail-ops-demo-annotated-current.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        304,
+        174,
+        330,
+        45
+      ],
+      "label": "服务标识",
+      "label_at": [
+        304,
+        148
+      ],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        304,
+        507,
+        900,
+        78
+      ],
+      "label": "实例明细",
+      "label_at": [
+        304,
+        482
+      ],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        658,
+        506,
+        282,
+        72
+      ],
+      "label": "状态/元数据",
+      "label_at": [
+        658,
+        586
+      ],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "input": "zabbix-host-list-node12.png",
+  "output": "zabbix-host-list-node12-annotated.png",
+  "items": [
+    {"type": "box", "rect": [216, 383, 144, 30], "label": "被监控主机", "label_at": [218, 346]},
+    {"type": "box", "rect": [729, 383, 150, 30], "label": "接口地址", "label_at": [722, 346]},
+    {"type": "box", "rect": [918, 383, 144, 30], "label": "模板", "label_at": [918, 346]},
+    {"type": "box", "rect": [1062, 383, 83, 30], "label": "启用状态", "label_at": [1038, 424]},
+    {"type": "box", "rect": [1122, 383, 52, 30], "label": "ZBX可用", "label_at": [1122, 424]}
+  ]
+}

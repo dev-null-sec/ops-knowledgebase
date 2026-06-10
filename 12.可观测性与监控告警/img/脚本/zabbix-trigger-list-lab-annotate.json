@@ -1,0 +1,74 @@
+{
+  "input": "zabbix-trigger-list-lab.png",
+  "output": "zabbix-trigger-list-lab-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        308,
+        460,
+        185,
+        31
+      ],
+      "label": "1 触发器名称",
+      "label_at": [
+        308,
+        432
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        716,
+        460,
+        250,
+        31
+      ],
+      "label": "2 表达式",
+      "label_at": [
+        716,
+        432
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        216,
+        459,
+        50,
+        52
+      ],
+      "label": "3 级别",
+      "label_at": [
+        216,
+        432
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        1188,
+        466,
+        75,
+        46
+      ],
+      "label": "4 标签",
+      "label_at": [
+        1124,
+        432
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    }
+  ]
+}

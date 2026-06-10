@@ -1,0 +1,39 @@
+{
+  "input": "k8s-grafana-template-21410-overview-wide.png",
+  "output": "k8s-grafana-template-21410-overview-wide-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [340, 190, 745, 333],
+      "label": "内存总览",
+      "label_at": [350, 160],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [1093, 190, 745, 333],
+      "label": "CPU总览",
+      "label_at": [1103, 160],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [340, 1027, 1498, 66],
+      "label": "对象数量",
+      "label_at": [350, 997],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    }
+  ]
+}

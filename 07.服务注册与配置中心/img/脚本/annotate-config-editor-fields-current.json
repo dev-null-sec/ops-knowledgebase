@@ -1,0 +1,45 @@
+{
+  "input": "nacos-config-editor-fields-ops-demo-current.png",
+  "output": "nacos-config-editor-fields-ops-demo-annotated-current.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [53, 163, 914, 122],
+      "label": "标识",
+      "label_at": [53, 137],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [53, 333, 914, 235],
+      "label": "属性",
+      "label_at": [53, 307],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [53, 599, 914, 50],
+      "label": "格式",
+      "label_at": [53, 573],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

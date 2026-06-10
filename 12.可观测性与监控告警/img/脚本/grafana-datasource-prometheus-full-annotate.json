@@ -1,0 +1,36 @@
+{
+  "input": "grafana-datasource-prometheus-full.png",
+  "output": "grafana-datasource-prometheus-full-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [342, 386, 520, 38],
+      "label": "数据源名称和默认项",
+      "label_at": [342, 340]
+    },
+    {
+      "type": "box",
+      "rect": [530, 684, 380, 36],
+      "label": "Prometheus URL",
+      "label_at": [530, 636]
+    },
+    {
+      "type": "box",
+      "rect": [334, 950, 565, 92],
+      "label": "认证方式",
+      "label_at": [334, 902]
+    },
+    {
+      "type": "box",
+      "rect": [333, 1708, 570, 88],
+      "label": "抓取间隔和超时",
+      "label_at": [333, 1660]
+    },
+    {
+      "type": "box",
+      "rect": [332, 2575, 205, 48],
+      "label": "保存并测试",
+      "label_at": [332, 2526]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "input": "k8s-grafana-template-21410-namespaces-wide.png",
+  "output": "k8s-grafana-template-21410-namespaces-wide-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [340, 386, 1498, 295],
+      "label": "命名空间Pod",
+      "label_at": [350, 356],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    }
+  ]
+}

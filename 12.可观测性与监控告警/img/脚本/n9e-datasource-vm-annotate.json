@@ -1,0 +1,8 @@
+{
+  "input": "n9e-datasource-vm.png",
+  "output": "n9e-datasource-vm-annotated.png",
+  "items": [
+    {"type": "box", "rect": [205, 168, 320, 40], "label": "Prometheus Like 数据源", "label_at": [205, 125]},
+    {"type": "box", "rect": [836, 168, 88, 40], "label": "启用中", "label_at": [836, 125]}
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "input": "nacos-config-history-ops-demo-current.png",
+  "output": "nacos-config-history-ops-demo-annotated-current.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        304,
+        354,
+        895,
+        30
+      ],
+      "label": "最新版本",
+      "label_at": [
+        304,
+        329
+      ],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        304,
+        401,
+        895,
+        30
+      ],
+      "label": "上一版本",
+      "label_at": [
+        304,
+        436
+      ],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        1064,
+        354,
+        137,
+        76
+      ],
+      "label": "回滚/对比",
+      "label_at": [
+        1064,
+        329
+      ],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

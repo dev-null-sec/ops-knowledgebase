@@ -1,0 +1,24 @@
+{
+  "input": "grafana-dashboard-import-datasource-mapping.png",
+  "output": "grafana-dashboard-import-datasource-mapping-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [330, 228, 605, 32],
+      "label": "导入后的看板名称",
+      "label_at": [330, 182]
+    },
+    {
+      "type": "box",
+      "rect": [330, 470, 605, 70],
+      "label": "选择 Prometheus 数据源",
+      "label_at": [330, 424]
+    },
+    {
+      "type": "box",
+      "rect": [330, 556, 80, 34],
+      "label": "导入",
+      "label_at": [430, 552]
+    }
+  ]
+}

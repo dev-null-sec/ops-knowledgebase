@@ -1,0 +1,39 @@
+{
+  "input": "k8s-prometheus-targets-kubelet.png",
+  "output": "k8s-prometheus-targets-kubelet-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [484, 82, 1032, 37],
+      "label": "筛选关键字",
+      "label_at": [494, 59],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [16, 239, 1553, 300],
+      "label": "kubelet /metrics",
+      "label_at": [26, 216],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [16, 557, 1553, 300],
+      "label": "cAdvisor",
+      "label_at": [26, 530],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    }
+  ]
+}

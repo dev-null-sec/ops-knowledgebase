@@ -1,0 +1,57 @@
+{
+  "input": "zabbix-latest-data-lab-custom-pagedown.png",
+  "output": "zabbix-latest-data-lab-custom-pagedown-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        350,
+        626,
+        170,
+        87
+      ],
+      "label": "1 自定义指标",
+      "label_at": [
+        350,
+        600
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        800,
+        626,
+        115,
+        88
+      ],
+      "label": "2 Last value",
+      "label_at": [
+        790,
+        600
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        1500,
+        660,
+        52,
+        24
+      ],
+      "label": "3 错误入口",
+      "label_at": [
+        1410,
+        636
+      ],
+      "color": "#DC2626",
+      "width": 2,
+      "font_size": 16
+    }
+  ]
+}

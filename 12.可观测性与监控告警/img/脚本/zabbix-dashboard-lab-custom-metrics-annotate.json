@@ -1,0 +1,57 @@
+{
+  "input": "zabbix-dashboard-lab-custom-metrics.png",
+  "output": "zabbix-dashboard-lab-custom-metrics-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        190,
+        90,
+        590,
+        335
+      ],
+      "label": "1 进程数趋势",
+      "label_at": [
+        190,
+        60
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        788,
+        86,
+        295,
+        200
+      ],
+      "label": "2 健康值",
+      "label_at": [
+        788,
+        60
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        185,
+        436,
+        898,
+        170
+      ],
+      "label": "3 当前问题",
+      "label_at": [
+        185,
+        410
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "input": "nacos-config-list-demo.png",
+  "output": "nacos-config-list-demo-annotated.png",
+  "items": [
+    {"type": "box", "rect": [280, 298, 960, 91], "label": "配置列表", "label_at": [1110, 405]},
+    {"type": "box", "rect": [326, 342, 126, 43], "label": "Data ID", "label_at": [330, 262]},
+    {"type": "arrow", "from": [365, 294], "to": [365, 342], "label": ""},
+    {"type": "box", "rect": [678, 342, 56, 43], "label": "格式", "label_at": [680, 262]},
+    {"type": "arrow", "from": [705, 294], "to": [705, 342], "label": ""}
+  ]
+}

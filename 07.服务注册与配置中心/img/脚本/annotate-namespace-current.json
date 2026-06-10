@@ -1,0 +1,43 @@
+{
+  "input": "nacos-namespace-ops-test-current.png",
+  "output": "nacos-namespace-ops-test-annotated-current.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        298,
+        235,
+        735,
+        34
+      ],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        973,
+        237,
+        34,
+        24
+      ],
+      "label": "配置数",
+      "label_at": [
+        960,
+        212
+      ],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

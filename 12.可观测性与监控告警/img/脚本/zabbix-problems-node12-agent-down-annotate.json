@@ -1,0 +1,11 @@
+{
+  "input": "zabbix-problems-node12-agent-down.png",
+  "output": "zabbix-problems-node12-agent-down-annotated.png",
+  "items": [
+    {"type": "box", "rect": [248, 552, 63, 61], "label": "发生时间", "label_at": [236, 515]},
+    {"type": "box", "rect": [360, 552, 129, 61], "label": "级别与恢复", "label_at": [354, 515]},
+    {"type": "box", "rect": [550, 552, 98, 61], "label": "主机", "label_at": [552, 515]},
+    {"type": "box", "rect": [676, 552, 276, 61], "label": "问题名称", "label_at": [680, 515]},
+    {"type": "box", "rect": [1148, 552, 104, 61], "label": "标签", "label_at": [1144, 515]}
+  ]
+}

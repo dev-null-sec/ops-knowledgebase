@@ -1,0 +1,17 @@
+{
+  "input": "k8s-grafana-template-13332-deployments-detail-wide.png",
+  "output": "k8s-grafana-template-13332-deployments-detail-wide-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [340, 768, 1498, 182],
+      "label": "Deployment副本",
+      "label_at": [350, 738],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    }
+  ]
+}

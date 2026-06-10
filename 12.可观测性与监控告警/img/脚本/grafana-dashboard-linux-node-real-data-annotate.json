@@ -1,0 +1,30 @@
+{
+  "input": "grafana-dashboard-linux-node-real-data.png",
+  "output": "grafana-dashboard-linux-node-real-data-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [316, 119, 212, 145],
+      "label": "三台主机 UP",
+      "label_at": [316, 74]
+    },
+    {
+      "type": "box",
+      "rect": [536, 120, 645, 292],
+      "label": "CPU 曲线和实例图例",
+      "label_at": [536, 74]
+    },
+    {
+      "type": "box",
+      "rect": [316, 424, 429, 190],
+      "label": "mon01/db01/cache01",
+      "label_at": [316, 380]
+    },
+    {
+      "type": "box",
+      "rect": [753, 424, 428, 190],
+      "label": "内存使用率",
+      "label_at": [753, 380]
+    }
+  ]
+}

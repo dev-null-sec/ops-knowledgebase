@@ -1,0 +1,11 @@
+{
+  "input": "nacos-service-list-demo.png",
+  "output": "nacos-service-list-demo-annotated.png",
+  "items": [
+    {"type": "box", "rect": [280, 247, 960, 90], "label": "服务列表", "label_at": [1110, 352]},
+    {"type": "box", "rect": [304, 286, 164, 50], "label": "服务名", "label_at": [310, 220]},
+    {"type": "arrow", "from": [350, 255], "to": [350, 286], "label": ""},
+    {"type": "box", "rect": [707, 286, 38, 50], "label": "IP 数", "label_at": [700, 220]},
+    {"type": "arrow", "from": [724, 255], "to": [724, 286], "label": ""}
+  ]
+}

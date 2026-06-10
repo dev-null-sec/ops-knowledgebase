@@ -1,0 +1,39 @@
+{
+  "input": "k8s-prometheus-targets-apiserver.png",
+  "output": "k8s-prometheus-targets-apiserver-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [484, 82, 711, 37],
+      "label": "筛选关键字",
+      "label_at": [494, 59],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [16, 239, 1231, 170],
+      "label": "apiserver target",
+      "label_at": [26, 216],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [1138, 335, 81, 25],
+      "label": "UP状态",
+      "label_at": [1138, 310],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    }
+  ]
+}

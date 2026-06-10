@@ -1,0 +1,80 @@
+{
+  "input": "nacos-config-list-ops-demo-current.png",
+  "output": "nacos-config-list-ops-demo-annotated-current.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        322,
+        350,
+        180,
+        28
+      ],
+      "label": "Data ID",
+      "label_at": [
+        322,
+        326
+      ],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        493,
+        350,
+        140,
+        28
+      ],
+      "label": "Group",
+      "label_at": [
+        493,
+        326
+      ],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        672,
+        351,
+        58,
+        27
+      ],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        780,
+        350,
+        100,
+        28
+      ],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

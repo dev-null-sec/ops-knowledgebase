@@ -1,0 +1,46 @@
+{
+  "input": "k8s-grafana-explore-demo-query.png",
+  "output": "k8s-grafana-explore-demo-query-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        646,
+        193,
+        580,
+        32
+      ],
+      "label": "Grafana查询",
+      "label_at": [
+        650,
+        165
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        515,
+        399,
+        708,
+        198
+      ],
+      "label": "曲线结果",
+      "label_at": [
+        1040,
+        372
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

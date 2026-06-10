@@ -1,0 +1,46 @@
+{
+  "input": "k8s-prometheus-query-kube-pod-info.png",
+  "output": "k8s-prometheus-query-kube-pod-info-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        45,
+        88,
+        420,
+        24
+      ],
+      "label": "对象查询",
+      "label_at": [
+        48,
+        65
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        18,
+        255,
+        1188,
+        180
+      ],
+      "label": "Pod维度",
+      "label_at": [
+        1040,
+        225
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

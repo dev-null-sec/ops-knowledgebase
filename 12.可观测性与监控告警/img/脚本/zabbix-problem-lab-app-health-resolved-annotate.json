@@ -1,0 +1,74 @@
+{
+  "input": "zabbix-problem-lab-app-health-resolved.png",
+  "output": "zabbix-problem-lab-app-health-resolved-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        214,
+        574,
+        235,
+        28
+      ],
+      "label": "1 发生/恢复时间",
+      "label_at": [
+        214,
+        546
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        450,
+        574,
+        86,
+        28
+      ],
+      "label": "2 状态",
+      "label_at": [
+        450,
+        546
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        730,
+        574,
+        195,
+        28
+      ],
+      "label": "3 问题名",
+      "label_at": [
+        730,
+        546
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        1034,
+        574,
+        55,
+        28
+      ],
+      "label": "4 Action 次数",
+      "label_at": [
+        1010,
+        546
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    }
+  ]
+}

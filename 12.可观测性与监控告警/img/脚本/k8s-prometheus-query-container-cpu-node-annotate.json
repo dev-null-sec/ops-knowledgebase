@@ -1,0 +1,46 @@
+{
+  "input": "k8s-prometheus-query-container-cpu-node.png",
+  "output": "k8s-prometheus-query-container-cpu-node-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        46,
+        88,
+        610,
+        24
+      ],
+      "label": "容器CPU",
+      "label_at": [
+        48,
+        65
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        18,
+        255,
+        1188,
+        140
+      ],
+      "label": "节点维度",
+      "label_at": [
+        1050,
+        225
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

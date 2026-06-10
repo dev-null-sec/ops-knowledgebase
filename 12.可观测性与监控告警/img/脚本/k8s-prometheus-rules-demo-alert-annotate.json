@@ -1,0 +1,66 @@
+{
+  "input": "k8s-prometheus-rules-demo-alert.png",
+  "output": "k8s-prometheus-rules-demo-alert-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        31,
+        157,
+        150,
+        28
+      ],
+      "label": "规则组",
+      "label_at": [
+        35,
+        132
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        52,
+        244,
+        250,
+        35
+      ],
+      "label": "告警规则",
+      "label_at": [
+        55,
+        218
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        1148,
+        247,
+        50,
+        25
+      ],
+      "label": "规则OK",
+      "label_at": [
+        1110,
+        218
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

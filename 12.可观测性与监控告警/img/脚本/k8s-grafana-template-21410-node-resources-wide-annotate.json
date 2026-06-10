@@ -1,0 +1,28 @@
+{
+  "input": "k8s-grafana-template-21410-node-resources-wide.png",
+  "output": "k8s-grafana-template-21410-node-resources-wide-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [340, 388, 745, 372],
+      "label": "节点CPU",
+      "label_at": [350, 358],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [1093, 388, 745, 372],
+      "label": "节点内存",
+      "label_at": [1103, 358],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    }
+  ]
+}

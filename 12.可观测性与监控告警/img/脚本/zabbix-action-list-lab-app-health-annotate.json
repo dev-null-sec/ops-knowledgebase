@@ -1,0 +1,57 @@
+{
+  "input": "zabbix-action-list-lab-app-health.png",
+  "output": "zabbix-action-list-lab-app-health-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        356,
+        214,
+        430,
+        28
+      ],
+      "label": "1 匹配条件",
+      "label_at": [
+        356,
+        184
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        802,
+        214,
+        455,
+        30
+      ],
+      "label": "2 Operation",
+      "label_at": [
+        802,
+        184
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        596,
+        94,
+        150,
+        28
+      ],
+      "label": "3 Action 名称",
+      "label_at": [
+        596,
+        64
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    }
+  ]
+}

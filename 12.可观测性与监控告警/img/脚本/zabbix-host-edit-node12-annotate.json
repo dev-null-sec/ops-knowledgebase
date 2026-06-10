@@ -1,0 +1,10 @@
+{
+  "input": "zabbix-host-edit-node12.png",
+  "output": "zabbix-host-edit-node12-annotated.png",
+  "items": [
+    {"type": "box", "rect": [238, 142, 456, 60], "label": "主机名与显示名", "label_at": [238, 104]},
+    {"type": "box", "rect": [239, 214, 514, 74], "label": "模板绑定", "label_at": [566, 214]},
+    {"type": "box", "rect": [239, 299, 514, 45], "label": "主机组", "label_at": [566, 300]},
+    {"type": "box", "rect": [299, 377, 604, 32], "label": "Agent接口", "label_at": [760, 340]}
+  ]
+}

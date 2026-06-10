@@ -1,0 +1,42 @@
+{
+  "input": "k8s-etcd-grafana-dashboard.png",
+  "output": "k8s-etcd-grafana-dashboard-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [316, 119, 932, 295],
+      "label": "leader 状态",
+      "label_at": [326, 86],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [1255, 119, 463, 295],
+      "label": "DB 大小",
+      "label_at": [1266, 86],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [1021, 423, 697, 674],
+      "label": "延迟与提交",
+      "label_at": [1033, 389],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

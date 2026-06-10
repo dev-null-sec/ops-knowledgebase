@@ -1,0 +1,30 @@
+{
+  "input": "k8s-etcd-query-leader.png",
+  "output": "k8s-etcd-query-leader-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [15, 82, 1472, 36],
+      "label": "查询语句",
+      "label_at": [32, 52],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [16, 254, 1568, 102],
+      "label": "leader 结果",
+      "label_at": [28, 224],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

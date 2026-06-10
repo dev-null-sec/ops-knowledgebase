@@ -1,0 +1,42 @@
+{
+  "input": "k8s-real-rule-deployment-expanded.png",
+  "output": "k8s-real-rule-deployment-expanded-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [32, 135, 1275, 55],
+      "label": "规则组",
+      "label_at": [32, 193],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [54, 406, 1695, 42],
+      "label": "表达式",
+      "label_at": [54, 451],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [54, 456, 295, 78],
+      "label": "持续时间与标签",
+      "label_at": [354, 479],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

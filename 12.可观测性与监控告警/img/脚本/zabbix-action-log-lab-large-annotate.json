@@ -1,0 +1,91 @@
+{
+  "input": "zabbix-action-log-lab-large.png",
+  "output": "zabbix-action-log-lab-large-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        476,
+        356,
+        156,
+        114
+      ],
+      "label": "1 Action",
+      "label_at": [
+        476,
+        326
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        728,
+        356,
+        162,
+        114
+      ],
+      "label": "2 Media type",
+      "label_at": [
+        728,
+        326
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        978,
+        356,
+        196,
+        114
+      ],
+      "label": "3 接收人",
+      "label_at": [
+        978,
+        326
+      ],
+      "color": "#2563EB",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        1442,
+        356,
+        50,
+        114
+      ],
+      "label": "4 Failed",
+      "label_at": [
+        1415,
+        326
+      ],
+      "color": "#DC2626",
+      "width": 2,
+      "font_size": 16
+    },
+    {
+      "type": "box",
+      "rect": [
+        1530,
+        356,
+        28,
+        114
+      ],
+      "label": "5 Info",
+      "label_at": [
+        1502,
+        326
+      ],
+      "color": "#DC2626",
+      "width": 2,
+      "font_size": 16
+    }
+  ]
+}

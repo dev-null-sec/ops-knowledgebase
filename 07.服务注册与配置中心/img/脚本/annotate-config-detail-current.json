@@ -1,0 +1,64 @@
+{
+  "input": "nacos-config-detail-ops-demo-current.png",
+  "output": "nacos-config-detail-ops-demo-annotated-current.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        322,
+        205,
+        365,
+        50
+      ],
+      "label": "配置标识",
+      "label_at": [
+        322,
+        179
+      ],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        352,
+        316,
+        390,
+        27
+      ],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        328,
+        555,
+        850,
+        68
+      ],
+      "label": "配置内容",
+      "label_at": [
+        328,
+        530
+      ],
+      "color": "#38BDF8",
+      "width": 1,
+      "font_size": 11,
+      "label_color": "#E0F2FE",
+      "text_color": "#0369A1",
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

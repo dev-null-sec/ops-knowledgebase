@@ -1,0 +1,66 @@
+{
+  "input": "k8s-alertmanager-demo-alert.png",
+  "output": "k8s-alertmanager-demo-alert-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        102,
+        358,
+        300,
+        38
+      ],
+      "label": "分组标签",
+      "label_at": [
+        105,
+        330
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        76,
+        460,
+        286,
+        32
+      ],
+      "label": "alertname",
+      "label_at": [
+        80,
+        432
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        928,
+        500,
+        155,
+        31
+      ],
+      "label": "severity",
+      "label_at": [
+        930,
+        470
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

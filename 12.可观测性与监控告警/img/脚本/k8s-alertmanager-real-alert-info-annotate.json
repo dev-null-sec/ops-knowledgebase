@@ -1,0 +1,42 @@
+{
+  "input": "k8s-alertmanager-real-alert-info.png",
+  "output": "k8s-alertmanager-real-alert-info-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [369, 358, 266, 38],
+      "label": "分组标签",
+      "label_at": [640, 365],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [345, 460, 1110, 101],
+      "label": "事件详情",
+      "label_at": [1460, 466],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [344, 561, 1041, 112],
+      "label": "告警标签",
+      "label_at": [1390, 566],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

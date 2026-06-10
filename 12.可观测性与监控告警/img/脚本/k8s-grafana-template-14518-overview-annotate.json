@@ -1,0 +1,39 @@
+{
+  "input": "k8s-grafana-template-14518-overview.png",
+  "output": "k8s-grafana-template-14518-overview-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [316, 119, 866, 290],
+      "label": "节点列表",
+      "label_at": [326, 98],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [316, 423, 429, 183],
+      "label": "接收流量",
+      "label_at": [326, 398],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [754, 423, 428, 183],
+      "label": "发送流量",
+      "label_at": [764, 398],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    }
+  ]
+}

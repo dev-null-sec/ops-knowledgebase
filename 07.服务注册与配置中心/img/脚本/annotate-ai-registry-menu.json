@@ -1,0 +1,10 @@
+{
+  "input": "nacos-ai-registry-menu.png",
+  "output": "nacos-ai-registry-menu-annotated.png",
+  "items": [
+    {"type": "box", "rect": [8, 99, 239, 207], "label": "AI 注册中心", "label_at": [260, 105]},
+    {"type": "arrow", "from": [252, 120], "to": [247, 120], "label": ""},
+    {"type": "box", "rect": [37, 137, 210, 168], "label": "Skill / Prompt / Agent / MCP", "label_at": [260, 148]},
+    {"type": "arrow", "from": [252, 164], "to": [247, 164], "label": ""}
+  ]
+}

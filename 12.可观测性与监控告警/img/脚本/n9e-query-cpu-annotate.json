@@ -1,0 +1,8 @@
+{
+  "input": "n9e-query-cpu.png",
+  "output": "n9e-query-cpu-annotated.png",
+  "items": [
+    {"type": "box", "rect": [296, 132, 790, 34], "label": "查询表达式", "label_at": [296, 91]},
+    {"type": "box", "rect": [226, 296, 990, 60], "label": "node12 / node13 已上报", "label_at": [226, 255]}
+  ]
+}

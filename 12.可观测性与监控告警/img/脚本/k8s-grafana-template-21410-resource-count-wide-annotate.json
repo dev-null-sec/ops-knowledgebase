@@ -1,0 +1,28 @@
+{
+  "input": "k8s-grafana-template-21410-resource-count-wide.png",
+  "output": "k8s-grafana-template-21410-resource-count-wide-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [340, 152, 1498, 410],
+      "label": "资源总数",
+      "label_at": [350, 122],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [340, 570, 1498, 448],
+      "label": "Pod QoS",
+      "label_at": [350, 540],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    }
+  ]
+}

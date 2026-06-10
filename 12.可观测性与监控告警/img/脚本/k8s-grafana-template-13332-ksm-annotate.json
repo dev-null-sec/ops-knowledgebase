@@ -1,0 +1,39 @@
+{
+  "input": "k8s-grafana-template-13332-ksm.png",
+  "output": "k8s-grafana-template-13332-ksm-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [317, 64, 260, 72],
+      "label": "变量筛选",
+      "label_at": [326, 42],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [339, 190, 632, 145],
+      "label": "资源请求",
+      "label_at": [350, 166],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [339, 540, 360, 83],
+      "label": "对象分组",
+      "label_at": [350, 518],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    }
+  ]
+}

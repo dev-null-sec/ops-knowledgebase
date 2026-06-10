@@ -1,0 +1,66 @@
+{
+  "input": "k8s-prometheus-targets-demo-up.png",
+  "output": "k8s-prometheus-targets-demo-up-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        30,
+        145,
+        310,
+        42
+      ],
+      "label": "ServiceMonitor",
+      "label_at": [
+        35,
+        128
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        1118,
+        232,
+        55,
+        25
+      ],
+      "label": "UP",
+      "label_at": [
+        1120,
+        205
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        336,
+        230,
+        420,
+        84
+      ],
+      "label": "目标标签",
+      "label_at": [
+        520,
+        205
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

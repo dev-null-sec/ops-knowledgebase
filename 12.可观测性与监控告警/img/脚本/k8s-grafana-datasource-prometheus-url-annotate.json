@@ -1,0 +1,46 @@
+{
+  "input": "k8s-grafana-datasource-prometheus-url.png",
+  "output": "k8s-grafana-datasource-prometheus-url-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [
+        526,
+        86,
+        380,
+        34
+      ],
+      "label": "数据源URL",
+      "label_at": [
+        530,
+        58
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [
+        349,
+        362,
+        545,
+        34
+      ],
+      "label": "认证方式",
+      "label_at": [
+        352,
+        333
+      ],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}

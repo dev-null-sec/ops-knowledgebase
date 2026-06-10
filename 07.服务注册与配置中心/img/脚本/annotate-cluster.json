@@ -1,0 +1,11 @@
+{
+  "input": "nacos-cluster-management.png",
+  "output": "nacos-cluster-management-annotated.png",
+  "items": [
+    {"type": "box", "rect": [232, 228, 970, 192], "label": "集群节点列表", "label_at": [232, 430]},
+    {"type": "box", "rect": [453, 244, 45, 33], "label": ""},
+    {"type": "arrow", "from": [500, 452], "to": [475, 277], "label": "UP 状态", "label_at": [455, 430]},
+    {"type": "box", "rect": [540, 241, 450, 38], "label": ""},
+    {"type": "arrow", "from": [720, 452], "to": [720, 279], "label": "节点元数据", "label_at": [665, 430]}
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "input": "k8s-real-alerts-firing-expanded.png",
+  "output": "k8s-real-alerts-firing-expanded-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [33, 135, 1732, 65],
+      "label": "真实规则组",
+      "label_at": [34, 202],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [33, 303, 1733, 437],
+      "label": "Pod 重启告警",
+      "label_at": [42, 742],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [33, 746, 1733, 500],
+      "label": "副本不足告警",
+      "label_at": [42, 1248],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}
+
+

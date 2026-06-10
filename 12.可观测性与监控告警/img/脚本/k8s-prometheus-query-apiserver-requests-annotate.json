@@ -1,0 +1,39 @@
+{
+  "input": "k8s-prometheus-query-apiserver-requests.png",
+  "output": "k8s-prometheus-query-apiserver-requests-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [16, 82, 1119, 36],
+      "label": "PromQL",
+      "label_at": [26, 59],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [1040, 207, 190, 22],
+      "label": "序列数量",
+      "label_at": [1040, 181],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [16, 253, 1231, 372],
+      "label": "verb/resource/code",
+      "label_at": [26, 230],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    }
+  ]
+}

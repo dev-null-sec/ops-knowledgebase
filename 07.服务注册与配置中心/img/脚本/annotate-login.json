@@ -1,0 +1,12 @@
+{
+  "input": "nacos-login.png",
+  "output": "nacos-login-annotated.png",
+  "items": [
+    {"type": "box", "rect": [679, 274, 354, 41], "label": "用户名", "label_at": [1048, 279]},
+    {"type": "arrow", "from": [1042, 296], "to": [1033, 296], "label": ""},
+    {"type": "box", "rect": [679, 355, 354, 41], "label": "密码", "label_at": [1048, 360]},
+    {"type": "arrow", "from": [1042, 376], "to": [1033, 376], "label": ""},
+    {"type": "box", "rect": [679, 411, 354, 40], "label": "登录", "label_at": [1048, 416]},
+    {"type": "arrow", "from": [1042, 431], "to": [1033, 431], "label": ""}
+  ]
+}

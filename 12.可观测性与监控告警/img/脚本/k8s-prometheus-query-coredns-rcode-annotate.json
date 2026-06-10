@@ -1,0 +1,28 @@
+{
+  "input": "k8s-prometheus-query-coredns-rcode.png",
+  "output": "k8s-prometheus-query-coredns-rcode-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [16, 82, 1135, 36],
+      "label": "PromQL",
+      "label_at": [26, 59],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [16, 253, 1231, 70],
+      "label": "响应码",
+      "label_at": [26, 230],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    }
+  ]
+}

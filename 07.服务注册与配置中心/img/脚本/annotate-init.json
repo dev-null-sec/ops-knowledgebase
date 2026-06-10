@@ -1,0 +1,10 @@
+{
+  "input": "nacos-init-password.png",
+  "output": "nacos-init-password-annotated.png",
+  "items": [
+    {"type": "box", "rect": [440, 394, 384, 41], "label": "设置 nacos 密码", "label_at": [842, 399]},
+    {"type": "arrow", "from": [836, 415], "to": [824, 415], "label": ""},
+    {"type": "box", "rect": [440, 451, 384, 40], "label": "提交初始化", "label_at": [842, 456]},
+    {"type": "arrow", "from": [836, 471], "to": [824, 471], "label": ""}
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "input": "k8s-grafana-import-dashboard-id-wide.png",
+  "output": "k8s-grafana-import-dashboard-id-wide-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [329, 346, 540, 38],
+      "label": "模板ID",
+      "label_at": [339, 316],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [869, 348, 63, 35],
+      "label": "Load",
+      "label_at": [879, 318],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    }
+  ]
+}

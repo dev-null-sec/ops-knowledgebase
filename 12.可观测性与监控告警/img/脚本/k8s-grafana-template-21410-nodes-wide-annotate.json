@@ -1,0 +1,28 @@
+{
+  "input": "k8s-grafana-template-21410-nodes-wide.png",
+  "output": "k8s-grafana-template-21410-nodes-wide-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [340, 164, 1498, 190],
+      "label": "节点健康",
+      "label_at": [350, 134],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    },
+    {
+      "type": "box",
+      "rect": [340, 544, 1498, 482],
+      "label": "节点资源",
+      "label_at": [350, 514],
+      "color": "#38BDF8",
+      "label_color": "#0EA5E9",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4
+    }
+  ]
+}

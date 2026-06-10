@@ -1,0 +1,42 @@
+{
+  "input": "k8s-etcd-prometheus-targets.png",
+  "output": "k8s-etcd-prometheus-targets-annotated.png",
+  "items": [
+    {
+      "type": "box",
+      "rect": [16, 238, 1568, 301],
+      "label": "etcd target",
+      "label_at": [36, 214],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [1476, 334, 55, 153],
+      "label": "全部 UP",
+      "label_at": [1454, 304],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    },
+    {
+      "type": "box",
+      "rect": [428, 335, 765, 181],
+      "label": "节点标签",
+      "label_at": [428, 304],
+      "color": "#38BDF8",
+      "label_color": "#38BDF8",
+      "width": 1,
+      "font_size": 12,
+      "label_padding": 4,
+      "label_radius": 4
+    }
+  ]
+}
